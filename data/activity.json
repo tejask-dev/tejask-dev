@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "profile": "tejask-dev",
-  "fetched_at": "2026-12-04T19:11:09Z",
-  "through": "2026-12-04",
+  "fetched_at": "2026-12-05T18:48:28Z",
+  "through": "2026-12-05",
   "sources": {
     "contributions": {
       "url": "https://github.com/users/tejask-dev/contributions",
@@ -1485,7 +1485,7 @@
     },
     {
       "date": "2026-11-30",
-      "level": 0
+      "level": 1
     },
     {
       "date": "2026-12-01",
@@ -1501,6 +1501,10 @@
     },
     {
       "date": "2026-12-04",
+      "level": 1
+    },
+    {
+      "date": "2026-12-05",
       "level": 0
     }
   ]
